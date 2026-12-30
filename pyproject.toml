@@ -1,0 +1,15 @@
+[project]
+name = "sampling-figures"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "fujisampler==0.1.0", "numpy==2.4.4", "pandas", "scipy==1.17.1", "shapely", "tqdm",
+    "matplotlib==3.10.8", "pillow", "logomaker", "ipykernel", "nbconvert",
+]
+
+[dependency-groups]
+dev = ["pytest"]
+interactive = ["jupyterlab"]
+
+[tool.uv]
+package = false

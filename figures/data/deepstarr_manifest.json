@@ -1,0 +1,67 @@
+{
+  "head": "DeepSTARR Dev",
+  "units": "log2 enrichment",
+  "example": 5353,
+  "example_distances": [
+    2,
+    5,
+    10,
+    15,
+    25,
+    50,
+    150
+  ],
+  "locus": {
+    "assembly": "dm3",
+    "coordinates": "1-based inclusive",
+    "chrom": "chr2R",
+    "start": 14213152,
+    "end": 14213400,
+    "strand": "+"
+  },
+  "comparison_wts": 1000,
+  "pilot": false,
+  "seed": 42,
+  "draws": 10000,
+  "benchmark": 2000,
+  "distances": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    15,
+    20,
+    25,
+    35,
+    50,
+    75,
+    100,
+    150
+  ],
+  "spacing": 0.5,
+  "margin": 0.001,
+  "fujisampler_revision": "6c92bd17e13c28591fe313ea4c970d857f3915ee",
+  "source_sha256": {
+    "tables/manifest.json": "76a34de2b3d0b032a07161d21a58bfa989ca5e8cbca426eead9b9efd84114a03",
+    "design.json": "341980eeea0a979af77f0abd654a7d0da02a0ca0eec74d2dd427f437fd489828",
+    "panel.tsv": "d6800c17d49a5d6191c667898cbbd76f4e85e9eb85275b789f6b96b010bce2af",
+    "Sequences_Test.fa": "98f7c7861eddcde2f7725282fe0ae3b75782f909dc342dc243fd81d1a6b17d06",
+    "deepstarr.model.json": "ee38fb4713ea27ea75060cb673a3d520a9d059f830ef477109bea04f4f9da1dc",
+    "deepstarr.model.h5": "c1fd8213e2aa580876959dfb48af6bd7d7f5b7fd2a7cc264f65c55288ac1e6e7",
+    "study.py": "2d53dd62b981ef941f4fe894ce23a34159693cb93eed2a6f980fa5cb0103a882",
+    "summarize.py": "00b831584e52ca779d62ad68f561ed46e0d253ae856565cbe61967f2d9d9b7f9",
+    "sample.py": "4a78176294ecdb1820e71193d34256d4e22fb64bb74948a271e0c2cdeb63c6d7",
+    "deepstarr.py": "98803d5e4b17ddbbd0a510d8cab6d56c233bf8b2b5670384fbe2c7f8ad4a536b"
+  },
+  "files": {
+    "deepstarr_wt5353.npz": "e40365e4ac53a063b809469b57cd1ba45d87665aaee89d77e81e65e023c9e5d7",
+    "deepstarr_library_metrics.csv.gz": "57ab2557356c538a8a6a123bcfe20c9e72d6b73b41a217254a4fa5be28a5a631"
+  }
+}

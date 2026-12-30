@@ -1,0 +1,21 @@
+{
+  "Sequences_Test.fa": {
+    "bytes": 12025132,
+    "md5": "c2d831a6e2cfb9345fa5e52de76bb453",
+    "sha256": "98f7c7861eddcde2f7725282fe0ae3b75782f909dc342dc243fd81d1a6b17d06",
+    "url": "https://data.starklab.org/almeida/DeepSTARR/Data/Sequences_Test.fa",
+    "canonical_release": "https://zenodo.org/records/5502060"
+  },
+  "deepstarr.model.json": {
+    "bytes": 11760,
+    "md5": "5ff496cd01189003a8dc3c231ed2c629",
+    "sha256": "ee38fb4713ea27ea75060cb673a3d520a9d059f830ef477109bea04f4f9da1dc",
+    "url": "https://dl.dropboxusercontent.com/scl/fi/y1mwsqpv2e514md9t68jz/deepstarr.model.json?rlkey=cdwhstqf96fibshes2aov6t1e"
+  },
+  "deepstarr.model.h5": {
+    "bytes": 2561968,
+    "md5": "dd0534693ed2bf4f47797dbd730ae923",
+    "sha256": "c1fd8213e2aa580876959dfb48af6bd7d7f5b7fd2a7cc264f65c55288ac1e6e7",
+    "url": "https://dl.dropboxusercontent.com/scl/fi/6nl6e2hofyw70lh99h3uk/deepstarr.model.h5?rlkey=hqfnivn199xa54bjh8dn2jpaf"
+  }
+}

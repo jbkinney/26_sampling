@@ -1,0 +1,17 @@
+# Paper figure defaults
+font.size: 7
+axes.titlesize: 7
+axes.labelsize: 6
+xtick.labelsize: 6
+ytick.labelsize: 6
+legend.fontsize: 7
+figure.titlesize: 8
+xtick.major.size: 2.0    # length in points (default is 3.5)
+ytick.major.size: 2.0
+axes.linewidth: 0.5    # width of the axes box/spines in points (default is 0.8)
+xtick.major.width: 0.5    # width of tick marks in points (default is 0.8)
+ytick.major.width: 0.5
+xtick.minor.width: 0.5
+ytick.minor.width: 0.5
+axes.labelpad: 2.0    # distance between axis and label in points (default is 4.0)
+
