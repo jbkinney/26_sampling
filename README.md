@@ -11,6 +11,26 @@ algorithms and the lac and GB1 model parameters. The locked environment installs
 FujiSampler 0.1.0 from PyPI. All other plotting inputs are in
 [figures/data](figures/data/README.md).
 
+## View the plots and data tables
+
+| Figure | Plot | Files | Source |
+| --- | --- | --- | --- |
+| 1B | lac promoter activity | [PDF](figures/raw/fig1/lac_activity_model.pdf) | [Notebook](figures/fig1_systems.ipynb) |
+| 1D | GB1 energy models | [PDF](figures/raw/fig1/gb1_energy_models.pdf) | [Notebook](figures/fig1_systems.ipynb) |
+| 2 | Random sampling | [PDF](figures/raw/fig2/random.pdf) · [PNG](figures/raw/fig2/random.png) | [Notebook](figures/fig2_random.ipynb) |
+| 3 | Sampled libraries | [PDF](figures/raw/fig3/libraries.pdf) · [PNG](figures/raw/fig3/libraries.png) | [Notebook](figures/fig3_libraries.ipynb) |
+| 4 | Benchmark | [PDF](figures/raw/fig4/benchmark.pdf) · [PNG](figures/raw/fig4/benchmark.png) | [Notebook](figures/fig4_benchmark.ipynb) |
+| 5 | DeepSTARR example | [PDF](figures/raw/fig5/fig5_deepstarr.pdf) · [PNG](figures/raw/fig5/fig5_deepstarr.png) | [Notebook](figures/fig5_deepstarr.ipynb) |
+| S1 | lac target placement | [PDF](figures/raw/si/lac_target_placement.pdf) | [Notebook](figures/figS1_S3_lac.ipynb) |
+| S2 | GB1 target placement | [PDF](figures/raw/si/gb1_target_placement.pdf) | [Notebook](figures/figS2_gb1.ipynb) |
+| S3 | lac cumulants | [PDF](figures/raw/si/lac_cumulants.pdf) | [Notebook](figures/figS1_S3_lac.ipynb) |
+| S4 | DeepSTARR comparison | [PDF](figures/raw/si/deepstarr.pdf) · [PNG](figures/raw/si/deepstarr.png) | [Notebook](figures/figS4_deepstarr.ipynb) |
+
+View the Figure 4 benchmark tables for [lac](figures/data/benchmark_results_lac.csv)
+and [GB1](figures/data/benchmark_results_gb1.csv) on GitHub, or download the
+[DeepSTARR metrics for Figures 5 and S4](figures/data/deepstarr_library_metrics.csv.gz)
+(compressed CSV). The [data notes](figures/data/README.md) describe the columns and units.
+
 ## Generate the panels
 
 Install [uv](https://docs.astral.sh/uv/) and run these commands from the
@@ -22,10 +42,12 @@ uv run --locked python scripts/make_figures.py
 ```
 
 An initial run took about three minutes on an Apple M4 Pro. Figure 3 took
-most of that time. The notebooks save plots under `figures/raw/`, cache
-computed arrays in `figures/cache/` and write executed notebook copies to
-`runs/notebooks/`. Remove the relevant cached arrays after changing simulation
-settings. The default run uses the saved benchmark and DeepSTARR results.
+most of that time. Rerunning a notebook overwrites its tracked plots in
+`figures/raw/`. Git ignores the cached arrays in `figures/cache/` and the
+executed notebook copies in `runs/notebooks/`. Remove the relevant cached
+arrays after changing simulation settings.
+
+The default run uses the saved benchmark and DeepSTARR results.
 It requires neither TensorFlow nor a GPU.
 
 Pass one or more figure numbers to run a subset. For example, the following
@@ -34,17 +56,6 @@ command generates Figure 4 and both plots in the shared S1 and S3 notebook.
 ```sh
 uv run --locked python scripts/make_figures.py 4 S1
 ```
-
-| Figure | Notebook | PDF paths under `figures/raw/` |
-| --- | --- | --- |
-| 1B, 1D | [lac and GB1 models](figures/fig1_systems.ipynb) | `fig1/lac_activity_model.pdf`, `fig1/gb1_energy_models.pdf` |
-| 2 | [Random sampling](figures/fig2_random.ipynb) | `fig2/random.pdf` |
-| 3 | [Sampled libraries](figures/fig3_libraries.ipynb) | `fig3/libraries.pdf` |
-| 4 | [Benchmark](figures/fig4_benchmark.ipynb) | `fig4/benchmark.pdf` |
-| 5 | [DeepSTARR example](figures/fig5_deepstarr.ipynb) | `fig5/fig5_deepstarr.pdf` |
-| S1, S3 | [lac targets and cumulants](figures/figS1_S3_lac.ipynb) | `si/lac_target_placement.pdf`, `si/lac_cumulants.pdf` |
-| S2 | [GB1 targets](figures/figS2_gb1.ipynb) | `si/gb1_target_placement.pdf` |
-| S4 | [DeepSTARR comparison](figures/figS4_deepstarr.ipynb) | `si/deepstarr.pdf` |
 
 For interactive use, run `uv run --locked --group interactive jupyter lab`.
 Open a notebook under `figures/` and run its cells in order with the project's
